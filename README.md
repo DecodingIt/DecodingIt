@@ -18,31 +18,38 @@ I have practical experience developing AI solutions across different industries 
 
 ## Technical Stack
 
+
+## Technical Stack
+
+**Agentic AI & LLMs:** LangGraph, CrewAI, MCP, RAG Pipelines, AI Agents, Prompt Engineering, LLM Integration
+
+**AI & Machine Learning:** PyTorch, TensorFlow, Scikit-learn, Sentence Transformers
+
+**Computer Vision & Document Intelligence:** OpenCV, CNNs, OCR, Image Processing
+
+**Cloud & Infrastructure:** AWS, Docker, Kubernetes
+
+**DevOps & MLOps:** Git, GitHub Actions, CI/CD, MLflow
+
+**AI Observability:** Langfuse
+
+**Software Testing:** Pytest
+
+**Backend Development:** FastAPI, Pydantic, REST APIs
+
+**Databases:** PostgreSQL
+
+**Intelligent Automation:** n8n, Workflow Orchestration, API Integration
+
 **Programming Languages:** Python, Java, C, C++, JavaScript
 
 **Scripting & Query Languages:** Bash, PowerShell, SQL
 
-**Web Technologies:** HTML, CSS
+**Data Processing:** Pandas, NumPy
 
 **Data & Configuration:** JSON, XML, YAML
 
-**AI & Machine Learning:** PyTorch, TensorFlow, Scikit-learn, Sentence Transformers
-
-**Agentic AI & LLM Frameworks:** LangGraph, CrewAI, MCP
-
-**AI Systems:** RAG Pipelines, AI Agents, Prompt Engineering, OCR, LLM Integration
-
-**Computer Vision:** OpenCV, CNNs, Image Processing
-
-**Backend & Infrastructure:** FastAPI, Pydantic, Docker, REST APIs, AWS
-
-**Databases:** PostgreSQL
-
-**DevOps & MLOps:** Git, GitHub Actions, CI/CD, MLflow
-
-**Intelligent Automation:** n8n, Workflow Orchestration, API Integration
-
-**Data Processing:** Pandas, NumPy
+**Web Technologies:** HTML, CSS
 
 ## Current Focus
 
