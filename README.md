@@ -16,7 +16,6 @@ I have practical experience developing AI solutions across different industries 
 - Cloud Computing and AI Deployment
 - Backend Development and API Integration
 
-## Technical Stack
 
 
 ## Technical Stack
